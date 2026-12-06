@@ -29,7 +29,7 @@ github:
   username: 79gun79 # change to your GitHub username
 
 twitter:
-  username: twitter_username # change to your Twitter username
+  username:
 
 instagram:
   url: https://www.instagram.com/j_gun2/
@@ -41,8 +41,7 @@ social:
   email: 79gun79@gmail.com # change to your email address
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/79gun79 # change to your GitHub homepage
+    - https://github.com/79gun79
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username

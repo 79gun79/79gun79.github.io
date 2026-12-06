@@ -1,35 +1,22 @@
 ---
-# the default layout is 'page'
 icon: fas fa-info-circle
 order: 4
 ---
 
-<img width="320" height="640" alt="화이트" src="https://github.com/user-attachments/assets/75063600-237b-4031-aeec-201a62c9d8a2" />
+# 안녕하세요, 프론트엔드 개발자 이재건입니다.
 
-<h2>안녕하십니까! 꿈을 꾸는 개발자 이재건입니다.</h2>
-블로그에 오신 여러분을 환영하며, 많은 관심 부탁드립니다. 감사합니다.
+문제의 맥락을 이해하고 동료와 소통하며, 지속 가능한 서비스를 만드는 개발자가 되고자 합니다.  
+현재 [**아크스퀘어**](https://arcsquare.ai/)에서 프론트엔드 개발자로 일하며 디자인 시스템과 사내 웹 애플리케이션을 개발하고 있습니다.
 
-<br>
+## 간단한 이력
 
----
+- **2026.02 ~ 현재** · (주)아크스퀘어 프론트엔드 개발자
+- **2025.03 ~ 2025.08** · 프로그래머스 데브코스 프론트엔드 과정
+- **2019.03 ~ 2025.02** · 성결대학교 컴퓨터공학과
 
-### 2025
+## 이 블로그에서는
 
-**`Aug 04`** <span style="margin: 10px">프로그래머스 수료</span>
+웹 개발을 공부하고 일하며 배운 내용을 기록합니다.  
+JavaScript, TypeScript, React, 알고리즘과 개발 과정에서 마주친 문제들을 정리하고 있습니다.
 
-**`Feb 14`** <span style="margin: 10px">성결대학교 졸업 (2019. 03. ~ 2025. 02.)</span>
-
----
-
-<!-- <div markdown="1" class="bbox">
-<details>
-<summary style="margin: 10px">
-<b style="margin-left: 5px">토글 제목</b>
-</summary>
-<div markdown="1">  
-
-내용
-  
-</div>
-</details>
-</div> -->
+더 자세한 프로젝트와 경험은 [포트폴리오](https://official-gunblog.web.app/)에서 볼 수 있습니다.
